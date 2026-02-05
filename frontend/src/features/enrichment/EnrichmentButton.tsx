@@ -1,7 +1,6 @@
 import { useState } from 'react';
 import { useQuery } from '@tanstack/react-query';
 import { outreachAPI } from '../../api/outreach';
-import { enrichmentAPI } from '../../api/enrichment';
 import StatusBadge from '../../components/StatusBadge';
 import Loader from '../../components/Loader';
 

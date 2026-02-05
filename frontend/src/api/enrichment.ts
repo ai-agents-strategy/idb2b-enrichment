@@ -1,5 +1,5 @@
 import { apiClient } from './client';
-import { EnrichmentJob, EnrichmentJobCreate } from '../types/lead';
+import type { EnrichmentJob, EnrichmentJobCreate } from '@/types/lead';
 
 export const enrichmentAPI = {
   async run(job: EnrichmentJobCreate): Promise<EnrichmentJob> {

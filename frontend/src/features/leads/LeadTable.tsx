@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Lead } from '../../types/lead';
+import type { Lead } from '@/types/lead';
 import { leadColumns } from './columns';
 import DataTable from '../../components/Table/DataTable';
 import { useEnrichmentRun, useOutreachSend, useLeadImport } from './hooks';

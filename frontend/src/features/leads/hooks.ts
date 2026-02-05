@@ -2,7 +2,6 @@ import { useMutation, useQueryClient } from '@tanstack/react-query';
 import { leadsAPI } from '../../api/leads';
 import { enrichmentAPI } from '../../api/enrichment';
 import { outreachAPI } from '../../api/outreach';
-import { Lead } from '../../types/lead';
 
 export function useLeadImport(projectId: string) {
   const queryClient = useQueryClient();

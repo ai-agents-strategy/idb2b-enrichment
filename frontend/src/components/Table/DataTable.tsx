@@ -5,6 +5,8 @@ import {
   getSortedRowModel,
   getFilteredRowModel,
   getPaginationRowModel,
+} from '@tanstack/react-table';
+import type {
   SortingState,
   ColumnFiltersState,
   VisibilityState,
@@ -12,7 +14,7 @@ import {
   ColumnDef,
 } from '@tanstack/react-table';
 import { useState } from 'react';
-import { Lead } from '../../types/lead';
+import type { Lead } from '@/types/lead';
 
 interface DataTableProps {
   data: Lead[];

@@ -1,9 +1,10 @@
 import { apiClient } from './client';
-import {
+import type {
   OutreachSendRequest,
   OutreachEvent,
-  OutreachStats
-} from '../types/lead';
+  OutreachStats,
+  Lead,
+} from '@/types/lead';
 
 export const outreachAPI = {
   async send(request: OutreachSendRequest): Promise<{ message: string; lead_count: number; campaign_id?: string; project_id: string }> {
